@@ -1,0 +1,149 @@
+/* ============================================
+   Student Management System - shared styles
+   ============================================ */
+
+:root {
+  --sms-primary: #4f46e5;
+  --sms-primary-dark: #4338ca;
+  --sms-bg: #f4f6fb;
+  --sms-sidebar-bg: #1e1b4b;
+  --sms-sidebar-text: #c7c9f2;
+  --sms-card-radius: 14px;
+}
+
+body {
+  background-color: var(--sms-bg);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* ---------- Auth pages (login / register) ---------- */
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+}
+
+.auth-card {
+  background: #fff;
+  border-radius: var(--sms-card-radius);
+  box-shadow: 0 20px 45px rgba(30, 27, 75, 0.25);
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 420px;
+}
+
+.auth-card .brand {
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: var(--sms-primary);
+}
+
+/* ---------- App shell (sidebar + navbar) ---------- */
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  flex-shrink: 0;
+  background: var(--sms-sidebar-bg);
+  color: var(--sms-sidebar-text);
+  padding: 1.5rem 1rem;
+}
+
+.sidebar .brand {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin-bottom: 2rem;
+  display: block;
+}
+
+.sidebar .nav-link {
+  color: var(--sms-sidebar-text);
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  margin-bottom: 0.25rem;
+  font-size: 0.95rem;
+}
+
+.sidebar .nav-link.active,
+.sidebar .nav-link:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+.main-content {
+  flex: 1;
+  padding: 1.5rem 2rem 3rem;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.stat-card {
+  border: none;
+  border-radius: var(--sms-card-radius);
+  box-shadow: 0 8px 20px rgba(30, 27, 75, 0.06);
+}
+
+.stat-card .stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.card {
+  border: none;
+  border-radius: var(--sms-card-radius);
+  box-shadow: 0 8px 20px rgba(30, 27, 75, 0.06);
+}
+
+.btn-primary {
+  background-color: var(--sms-primary);
+  border-color: var(--sms-primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--sms-primary-dark);
+  border-color: var(--sms-primary-dark);
+}
+
+.table thead {
+  background-color: #eef0fd;
+}
+
+.badge-role-admin {
+  background-color: #f43f5e;
+}
+
+.badge-role-user {
+  background-color: #0ea5e9;
+}
+
+.error-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  color: #fff;
+}
+
+.error-page h1 {
+  font-size: 6rem;
+  font-weight: 800;
+}
+
+@media (max-width: 768px) {
+  .app-shell { flex-direction: column; }
+  .sidebar { width: 100%; }
+}
